@@ -1,7 +1,7 @@
 # README: Sales Order & Material Tracking Report (ZKIRB_SD_MM_SALES_TRACKING)
 
 ## Project Overview
-This project is a custom SAP ABAP report developed as part of the KIIT SAP Project Work. It focuses on the **Sales and Distribution (SD)** and **Materials Management (MM)** functional areas by creating a **Sales Order Tracking & Material Status Report**. The program provides a unified view of sales document headers, items, and material descriptions using the ALV (ABAP List Viewer) framework.
+This project is a custom SAP ABAP report developed as part of the SAP Project Work. It focuses on the **Sales and Distribution (SD)** and **Materials Management (MM)** functional areas by creating a **Sales Order Tracking & Material Status Report**. The program provides a unified view of sales document headers, items, and material descriptions using the ALV (ABAP List Viewer) framework.
 
 ## Functional Features
 * **Consolidated Reporting**: Merges data from `VBAK` (Header), `VBAP` (Item), and `MAKT` (Material Description) into a single, searchable list.
